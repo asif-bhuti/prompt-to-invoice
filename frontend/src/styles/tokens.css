@@ -1,0 +1,108 @@
+:root {
+  color-scheme: light;
+
+  /* Spacing scale */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 36px;
+  --space-2xl: 56px;
+  --space-search-pad: 36px;
+
+  /* Type scale */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.4375rem;
+  --text-2xl: 1.875rem;
+  --text-display: clamp(1.75rem, 2.2vw + 0.9rem, 2.375rem);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-micro: 120ms;
+  --dur-short: 200ms;
+
+  /* Layout */
+  --container: 1380px;
+  --gutter: 32px;
+  --gap-columns: 24px;
+  --radius-input: 6px;
+  --radius-stock: 8px;
+  --radius-card: 8px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-sticky: 200;
+  --z-modal: 400;
+  --z-toast: 500;
+
+  /* deXevel Strategic Modernism palette (zero pure #FFFFFF) */
+  --color-paper: #ECE5DB;
+  --color-paper-2: #EFE8DE;
+  --color-paper-3: #E3DACD;
+  --color-desk: #EFE8DE;
+  --color-cotton: #FAF6F0;
+  --color-cotton-dim: #F4EEE5;
+  --color-ink: #1D1614;
+  --color-ink-2: #3A2F2B;
+  --color-print: #1D1614;
+  --color-muted: #5F524B;
+  --color-rule: #D7CDC0;
+  --color-rule-2: #C3B7A8;
+
+  /* Espresso board primary control */
+  --color-board: #171210;
+  --color-board-hover: #2C2320;
+  --color-board-type: #FAF6F0;
+
+  /* Pressed Coral editorial signal */
+  --color-accent: #BA4A34;
+  --color-accent-text: #8F3220;
+  --color-accent-hover: #9F3D29;
+  --color-accent-soft: #F3E0DA;
+  --color-accent-ink: #FAF6F0;
+  --color-focus: #BA4A34;
+  --color-paid: #BA4A34;
+
+  /* Semantic financial status tokens */
+  --color-success: #1B5A40;
+  --color-success-soft: #DCEBE4;
+  --color-error: #B63322;
+  --color-error-soft: #F5DFDC;
+  --color-warn: #804C14;
+  --color-warn-soft: #F4E7D3;
+  --color-draft: #524742;
+  --color-draft-soft: #E9E2D8;
+
+  /* Modal backdrop */
+  --color-backdrop: rgba(23, 18, 16, 0.48);
+
+  /* Textures & letterpress tactile stock elevation */
+  --tex-cotton: url("/cotton.svg");
+  --tex-desk: url("/felt.svg");
+  --shade: 32% 0.03 50;
+  --lit: 100% 0.005 80;
+  --edge-stock: inset 0 1px 0 oklch(var(--lit) / 0.9),
+    inset 0 -1px 0 oklch(var(--shade) / 0.08),
+    0 0 0 0.5px oklch(var(--shade) / 0.22),
+    0 1px 0 oklch(var(--shade) / 0.12);
+  --cast-stock: 6px 6px 14px -8px oklch(var(--shade) / 0.28);
+  --cast-modal: 0 20px 44px -16px rgba(23, 18, 16, 0.34);
+  --press-groove: inset 1px 1.5px 2px oklch(var(--shade) / 0.16),
+    inset -1px -1px 0 oklch(var(--lit) / 0.85),
+    0 0 0 0.5px oklch(var(--shade) / 0.18);
+
+  /* Typography */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-outlier: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --tracking-display: -0.025em;
+  --display-weight: 600;
+}

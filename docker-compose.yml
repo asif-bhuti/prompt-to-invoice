@@ -1,0 +1,36 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "4310:4310"
+    environment:
+      PORT: "4310"
+      NODE_ENV: "${NODE_ENV:-demo}"
+      DEMO_MODE: "${DEMO_MODE:-true}"
+      # In production (NODE_ENV=production), JWT_SECRET must be supplied explicitly;
+      # in demo mode (NODE_ENV=demo, DEMO_MODE=true), the server generates a 256-bit ephemeral secret.
+      JWT_SECRET: "${JWT_SECRET:-}"
+      MONGODB_URI: "${MONGODB_URI:-}"
+      ALLOWED_ORIGINS: "http://localhost:4310,http://127.0.0.1:4310"
+      ENABLE_LIVE_GEMINI: "${ENABLE_LIVE_GEMINI:-false}"
+      GEMINI_API_KEY: "${GEMINI_API_KEY:-}"
+    volumes:
+      - pti_uploads:/app/backend/uploads
+    restart: unless-stopped
+
+  # Optional MongoDB profile: start with `docker compose --profile mongo up -d`
+  mongo:
+    image: mongo:7
+    profiles:
+      - mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - pti_mongo:/data/db
+    restart: unless-stopped
+
+volumes:
+  pti_uploads:
+  pti_mongo:
