@@ -1,5 +1,5 @@
 # Stage 1: Build frontend static bundle
-FROM node:22-alpine AS frontend-builder
+FROM node:24-alpine AS frontend-builder
 WORKDIR /app/frontend
 COPY frontend/package.json frontend/package-lock.json ./
 RUN npm ci
@@ -7,7 +7,7 @@ COPY frontend/ ./
 RUN npm run build
 
 # Stage 2: Production single-container Express 5 server (serves /api, /uploads, and built SPA)
-FROM node:22-alpine AS runtime
+FROM node:24-alpine AS runtime
 WORKDIR /app
 
 COPY backend/package.json backend/package-lock.json ./backend/
