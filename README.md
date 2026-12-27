@@ -1,4 +1,8 @@
+![PromptToInvoice natural-language invoicing workbench and live A4 invoice preview](docs/cover.png)
+
 # PromptToInvoice
+
+**Live Demo:** https://dexevel-prompt-to-invoice-602680241700.europe-west1.run.app (1-click seeded Demo Mode, zero signup, zero Gemini API spend)
 
 Hardened natural-language invoicing workbench built with Express 5, React 19, and Vite. Includes a 1-click seeded Live Demo Mode (zero database setup and zero Gemini API quota spend) alongside optional MongoDB persistence and optional live Gemini parsing.
 
